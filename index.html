@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> amazon</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  
+    <style>
+        *{
+    margin:0;
+    font-family:arial;
+    border:border-box;
+}
+.navbar{
+     height: 60px;  
+     background-color: #0f1111;
+    color:white;
+    display:flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.nav-logo{
+    height: 50px;
+    width:100px;
+}
+.logo{
+    background-image:url("https://i0.wp.com/www.dafontfree.co/wp-content/uploads/2021/11/Amazon-Logo-Font-1-scaled.jpg?resize=2560%2C1578");
+    background-size: cover;
+    height: 50px;
+    width:100px;
+}
+.border{
+    border:2px solid transparent;
+}
+.border:hover{
+    border:2px solid white;
+}
+/** box2**/
+.add-first{
+    color:#CCCCCC;
+    font-size:0.85rem;
+    margin-left:15px;
+}
+.add-second{
+    font-size:1rem;
+    margin-left:3px;
+}
+.add-icon{
+    display:flex;
+    align-items:center;
+}
+/**box3**/
+.nav-search{
+    display:flex;
+    justify-content: space-evenly;
+    background-color:pink;
+    width:620px;
+    height:40px;
+    border-radius:3px;
+}
+.nav-search:hover{
+    border:2px solid orange;
+}
+
+.search-select{
+    background: color #f3f3f3;
+    width:50px;
+    text-align: center;
+    border-top-left-radius: 3px;
+    border-bottom-left-radius: 3px;
+    border:none;
+}
+.search-input{
+    width:100%;
+    font-size:1rem;
+    border:none;
+
+}
+.search-icon{
+    width:45px;
+    align-items: center;
+    display:flex;
+    justify-content: center;
+    font-size:1.3rem;
+    background-color:#febd68;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+    color:#0f1111;
+}
+/**box4**/
+span{
+    font-size:0.7rem;
+
+}
+.nav-second{
+    font-size: 0.85rem;
+    font-weight:700;
+}
+/**box6**/
+.nav-cart i{
+    font-size:30px;
+}
+.nav-cart{
+    font-size:0.85rem;
+    font-weight: 700;}
+
+    /**panel**/
+    .panel{
+        height:40px;
+        background-color: #222f3d;
+        display:flex;
+        color:white;
+        align-items:center;
+        justify-content: space-evenly;
+    }
+    .panel-ops P{
+        display:inline;
+        margin-left: 15px;
+    }
+   .panel-ops{
+        width:70%;
+        font-size:0.85rem;
+
+    }
+    .panel-deals{
+        font-size:0.9rem;
+        font-weight: 700;
+    }
+    /** hero section**/
+    .hero-section{
+        background-image:url("https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/GW/Megahomesale/Hero/Table-decoratives.pc_1._CB569293130_.jpg");
+
+       background-size: cover;
+        height:400px;
+        display: flex;
+        justify-content: center;
+        align-items:flex-end;
+
+    }
+    .hero-msg{
+        background-color: white;
+        color:black;
+        height:40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size:0.85rem;
+        width:80%;
+        margin-bottom:25px;
+    }
+    .hero-msg a{
+        color:#007185;
+    }
+    /**box section**/
+    .box{
+        border:2ps solid black;
+        height:400px;
+        width:23%;
+        background-color: white;
+        padding: 20px 0px 15px;
+        margin-top: 15px;
+        display:inline
+    }
+    .shop-section{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content:space-evenly;
+        background-color: #e2e7e6;
+
+    }
+    .box-image{
+        height: 320px;
+        background-size: cover;
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+
+    }
+    .box-content{
+        margin-left: 1rem;
+        margin-right: 1rem;
+    }
+    .box-content p{
+        color:#007185;
+    
+    }
+    /**footer**/
+    footer{
+        margin-top: 15px;
+    }
+    .foot-panel1{
+        background-color: #374758;
+        color: white;
+        height: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+    }
+    .foot-panel2{
+        background-color: #222f3d;
+        color: white;
+        height: 300px;
+        display: flex;
+        justify-content: space-evenly;
+    }
+    ul{
+        margin-top: 20px;
+    }
+    ul a{
+        display: block;
+        font-size: 0.85rem;
+        margin-top: 10px;
+        color: #dddddd;
+
+
+    }
+    .foot-panel3{
+        background-color: #222f3d;
+        color: white;
+        border-top: 0.5px solid white;
+        height: 70px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .logo{
+        background-image: url("https://i0.wp.com/www.dafontfree.co/wp-content/uploads/2021/11/Amazon-Logo-Font-1-scaled.jpg?resize=2560%2C1578");
+        background-size: cover;
+        height: 50px;
+        width: 100px;
+
+    }
+    .foot-panel4{
+        background-color: #0f1111;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 70px;
+
+    }
+    .pages{
+       
+        padding: 25px;
+
+    }
+.copyright{
+    padding-top: 5px;
+    
+
+
+}
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-logo border">
+                <div class="logo"></div>
+             </div>
+
+             <div class="nav-address border">
+                <p class="add-first"> Deliever to</p>
+                <div class="add-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p class="add-second">India</p>
+                </div>
+             </div>
+             <div class="nav-search">
+                <select class="search-select">
+                    <option> All</option> </select>
+                <input placeholder="Search Amazon" class="search-input">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+
+                
+             </div>
+             <div class="nav-signin border">
+                <p> <span> Hello, sign in</span></p>
+                <p class="nav-second"> Account & Lists </p>
+            </div>
+            <div class="nav-return border">
+                <p> <span> Returns</span></p>
+                <p class="nav-second"> & Orders </p>
+            </div>
+            <div class="nav-cart border">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Cart
+            </div>
+        </div>
+        <div class="panel">
+            <div class-="panel-all">
+                <i class="fa-solid fa-bars"></i>
+                All
+            </div>
+            <div class="panel-ops">
+                <p> Today's Deals</p>
+                <p>Customer Service</p>
+                <p>Registery</p>
+                <p>Gifts Carts</p>
+                <p>Sell</p>
+            </div>
+            <div class="panel-deals">
+                Shop deals with Electronics
+            </div>
+        </div>
+    </header>
+    <div class="hero-section">
+        <div class="hero-msg">
+            <p>You are on amazon.com. You can also shop on Amazon India for millions products with fast local delievery.<a> Click here to go to amazon.in </a></p>
+        </div>
+    </div>
+    <div class="shop-section">
+        <div class="box1 box" >
+           <div class="box-content"> <h2>Health and Personal Care</h2>
+            <div class="box-image" style="background-image: url(https://m.media-amazon.com/images/I/51Jd+AqxacL._SL1000_.jpg);"></div>
+                <p>See More</p>
+             </div>
+            </div>
+        <div class="box2 box">  <div class="box-content"> <h2>Home Decore</h2>
+            <div class="box-image" style="background-image: url(https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2023/EBF23/Fuji_Desktop_Single_image_EBF_1x_v6._SY304_CB573698005_.jpg);"></div>
+                <p>See More</p>
+            </div>
+        </div>
+        <div class="box3 box"> <div class="box-content"> <h2>Cotton Bedsheets</h2>
+            <div class="box-image" style="background-image: url(https://m.media-amazon.com/images/I/71qavbyoO9L._AC_UL480_FMwebp_QL65_.jpg);"></div>
+                <p>See More</p>
+            </div>
+        </div>
+        <div class="box4 box">  <div class="box-content"> <h2> Furnitures</h2>
+            <div class="box-image" style="background-image: url(https://m.media-amazon.com/images/G/31/img16/furniture/megamenu/sofa._V507978361_.jpg);"></div>
+                <p>See More</p>
+            </div>
+        </div>
+            <div class="box5 box" >
+                <div class="box-content"> <h2>Watches</h2>
+                 <div class="box-image" style="background-image: url(https://m.media-amazon.com/images/G/31/img19/Fashion/DesktopSubnav/Updated/W.jpg);"></div>
+                     <p>See More</p>
+                  </div>
+             </div>
+             <div class="box6 box">  <div class="box-content"> <h2>Silver Jwellery</h2>
+                 <div class="box-image" style="background-image: url(https://m.media-amazon.com/images/G/31/img19/Jew/Feb/380-500.jpg);"></div>
+                     <p>See More</p>
+                 </div>
+             </div>
+             <div class="box7 box"> <div class="box-content"> <h2>Large Appliances</h2>
+                 <div class="box-image" style="background-image: url(https://m.media-amazon.com/images/G/31/img17/Home/LA/VisualSubNav/1080777_380x500-1._CB493462938_.jpg);"></div>
+                     <p>See More</p>
+                 </div>
+             </div>
+             <div class="box8 box">  <div class="box-content"> <h2>Beauty and Grooming</h2>
+                 <div class="box-image" style="background-image: url(https://m.media-amazon.com/images/G/31/img24/Fashion/AF/Flip/Springsummerflip/CMLheros/Halos/8._CB580484771_.png);"></div>
+                     <p>See More</p>
+                 </div>
+             </div>
+    </div>
+    <footer>
+        <div class="foot-panel1">
+            Back to Top
+        </div>
+        <div class="foot-panel2">
+            <ul>
+                <p>Get to know us</p>
+                <a>Careers</a>
+                <a>Blog</a>
+                <a> About Amazon</a>
+                <a> Investor Relations</a>
+                <a>Amazon Devices</a>
+                <a> Amazon Science</a>
+            </ul>
+            <ul>
+                <p>Get to know us</p>
+                <a>Careers</a>
+                <a>Blog</a>
+                <a> About Amazon</a>
+                <a> Investor Relations</a>
+                <a>Amazon Devices</a>
+                <a> Amazon Science</a>
+            </ul>
+            <ul>
+                <p>Get to know us</p>
+                <a>Careers</a>
+                <a>Blog</a>
+                <a> About Amazon</a>
+                <a> Investor Relations</a>
+                <a>Amazon Devices</a>
+                <a> Amazon Science</a>
+            </ul>
+            <ul>
+                <p>Get to know us</p>
+                <a>Careers</a>
+                <a>Blog</a>
+                <a> About Amazon</a>
+                <a> Investor Relations</a>
+                <a>Amazon Devices</a>
+                <a> Amazon Science</a>
+            </ul>
+        </div>
+        <div class="foot-panel3">
+            <div class="logo"> </div>
+        </div>
+        <div class="foot-panel4">
+            <div class="pages">
+                <a>Conditions of Use</a>
+                <a>Privacy Notice</a>
+                <a>Your Ads Privacy Choices</a>
+         <div class="copyright">
+              © 1996-2024, Amazon.com, Inc. or its affiliates
+          </div>
+      </footer>
+</body>
+</html>
+   
